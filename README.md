@@ -31,7 +31,7 @@ Alongside the municipal work he builds software, with AI agents writing most of 
 
 | In municipal waste management since | Contributions in the last year | Repositories | Languages in use |
 |:---:|:---:|:---:|:---:|
-| **2007** | **2,600+** | **11** | **TypeScript · Rust · Go · PHP** |
+| **2007** | **2,600+** | **12** | **TypeScript · Rust · Go · PHP** |
 
 </div>
 
